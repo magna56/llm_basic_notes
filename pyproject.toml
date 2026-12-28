@@ -1,0 +1,27 @@
+[project]
+name = "inference-engineering"
+version = "0.1.0"
+description = "Hands-on learning workspace for AI / inference engineering"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "anthropic>=1.0",
+    "pydantic>=2",
+    "httpx",
+    "rich",
+]
+
+[dependency-groups]
+local = [
+    "torch",
+    "transformers",
+    "mlx-lm",
+    "rank-bm25",
+    "matplotlib",
+    "numpy",
+    "ipykernel>=7.4.0",
+    "graphviz>=0.21",
+]
+
+[tool.uv]
+package = false
+default-groups = ["local"]  # so plain `uv run` keeps torch/mlx installed

@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+results/
+*.gguf
+*.safetensors
+adapters/
+.DS_Store
+.ipynb_checkpoints/

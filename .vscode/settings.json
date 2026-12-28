@@ -1,0 +1,8 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  "python.terminal.activateEnvironment": true,
+  "jupyter.notebookFileRoot": "${fileDirname}",
+  "files.exclude": { "**/__pycache__": true, ".venv": true },
+  "workbench.startupEditor": "none",
+  "terminal.integrated.cwd": "${workspaceFolder}"
+}
