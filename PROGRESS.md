@@ -14,8 +14,13 @@ Tick items as you finish them and write down the numbers you measured. Those num
 
 ## Phase 1: How a neural network learns (`00-build-gpt/`)
 - [ ] 3Blue1Brown *Neural networks* ch. 1–3
-- [ ] Karpathy #1 micrograd, coded along in `micrograd/`
+- [ ] `micrograd/01_derivatives`
+- [ ] `micrograd/02_value_graph`
+- [ ] `micrograd/03_backprop`
+- [ ] `micrograd/04_more_ops`
+- [ ] `micrograd/05_tiny_neural_net` (final loss: ___)
 - [ ] `training_loop.ipynb` and its 4 questions
+- [ ] (Optional) Karpathy #1 micrograd at 1.5x as review
 - [ ] Done when: I can explain `loss.backward()` and `optimizer.step()` without notes, and predict the sign of a gradient
 
 ## Phase 2: Language models from scratch (`00-build-gpt/`)

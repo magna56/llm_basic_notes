@@ -20,13 +20,24 @@ device = 'mps' if torch.backends.mps.is_available() else 'cpu'
 
 ## Phase 1: How a neural network learns (~8 h)
 
-**Watch**
-1. 3Blue1Brown *Neural networks* ch. 1–3 (~55 min, no code). Ch. 2 (gradient descent) and ch. 3 (backpropagation) give you the "foggy hill" picture you'll then build in code.
-2. Karpathy **#1: The spelled-out intro to neural networks and backpropagation: building micrograd** (~2.5 h). Code along in `micrograd/micrograd.ipynb`. Good place to pause: about 1 hour in, after he does backpropagation by hand.
+**Exercise-first:** you build everything yourself in 5 notebooks, with checks that turn ✅ when your code is right. Karpathy's video becomes optional review afterwards.
 
-**Setup:** about 40 minutes in, he draws diagrams with graphviz. It's already installed (system package + Python package).
+**Watch first:** 3Blue1Brown *Neural networks* ch. 1–3 (~55 min, no code). Ch. 2 (gradient descent) and ch. 3 (backpropagation) give you the "foggy hill" picture you'll build in code.
 
-**Do:** `training_loop.ipynb`. After micrograd it should feel like review. Answer its 4 questions.
+**Do, in order** (in `micrograd/`; one notebook per session):
+| Notebook | You build | Time |
+|---|---|---|
+| `01_derivatives` | Slopes by nudging; the two rules for `+` and `*` | ~30 min |
+| `02_value_graph` | A `Value` class that records the computation graph | ~30 min |
+| `03_backprop` | Backprop by hand, then automatic `backward()` | ~45 min |
+| `04_more_ops` | `tanh`, `exp`, `**`; your engine checked against PyTorch | ~40 min |
+| `05_tiny_neural_net` | Neuron → Layer → MLP, trained with the standard 4-step loop | ~45 min |
+
+Each notebook has ✏️ exercises with `TODO`s, check cells, and 🤔 predict-before-you-run steps. Reference answers are in `micrograd/solutions/`: look only after a real attempt.
+
+**Then:** `training_loop.ipynb`, which should feel like easy review by now. Answer its 4 questions.
+
+**Optional review:** Karpathy **#1: The spelled-out intro to neural networks and backpropagation: building micrograd**, at 1.5x without coding, to watch an expert build what you just built.
 
 **Done when:** you can explain, without notes, what `loss.backward()` and `optimizer.step()` do, and you can predict the sign of a gradient (the predict-then-run cell in `training_loop.ipynb` section 3).
 

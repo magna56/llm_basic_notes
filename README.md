@@ -20,7 +20,7 @@ Every phase follows the same loop: **Watch** (visual intuition first, then code)
 
 | Phase | Topic | Watch first | Then build | Folder | ~Hours |
 |---|---|---|---|---|---|
-| 1 | How a neural network learns | 3Blue1Brown *Neural networks* ch. 1–3 → Karpathy **#1 micrograd** | Your own micrograd; `training_loop.ipynb` | [`00-build-gpt/`](00-build-gpt/) | 8 |
+| 1 | How a neural network learns | 3Blue1Brown *Neural networks* ch. 1–3 (Karpathy **#1 micrograd** as optional review afterwards) | 5 exercise notebooks that rebuild micrograd from scratch (`micrograd/01–05`), then `training_loop.ipynb` | [`00-build-gpt/`](00-build-gpt/) | 6–8 |
 | 2 | Language models from scratch | Karpathy **#2 makemore Part 1** → **#3 makemore Part 2 (MLP)** | Bigram and MLP name generators; `concepts.ipynb` §1–5 | [`00-build-gpt/`](00-build-gpt/) | 10 |
 | 3 | Transformers | 3Blue1Brown ch. 5–6 (GPT, attention) → Karpathy **#7 Let's build GPT** | Your own GPT trained on Shakespeare | [`00-build-gpt/`](00-build-gpt/) | 10 |
 | 4 | Running models locally | — | Ollama benchmarks, quantization, a KV cache for *your* GPT | [`04-local-inference/`](04-local-inference/) | 8 |
